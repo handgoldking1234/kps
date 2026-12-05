@@ -151,6 +151,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero .tx{position:absolute;left:18px;top:18px;color:#fff;z-index:2}
 .hero .tx b{font-size:28px;font-weight:900;display:block;line-height:1.1}
 .hero .tx span{font-size:13px;opacity:.92}
+/* no animation */
+*,*::before,*::after{animation:none!important;transition:none!important}
+.scr{transform:none!important;opacity:1!important}
+.scr:not(.on){visibility:hidden!important}
+.scr.on{visibility:visible!important}
+.press:active,.btn:active,.nav button:active{transform:none!important}
 </style>
 </head>
 <body>
