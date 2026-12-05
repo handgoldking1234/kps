@@ -39,6 +39,7 @@ a{color:inherit;text-decoration:none}
 .stat{background:#F7F8FA;border-radius:12px;padding:12px}.stat span{display:block;font-size:12px;color:#6B7079}.stat b{font-size:20px}
 .mbtn2{flex:1;height:52px;border-radius:12px;background:#F2F3F6;display:inline-flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;border:none;font-family:inherit;color:#212124;cursor:pointer}
 .mbtn2.red{background:#E60012;color:#fff}
+.mbar{position:sticky;bottom:0;z-index:2;background:#FFFFFF;margin:20px -20px 0;padding:12px 20px 24px;border-top:1px solid #EAEBEE}
 
 body{background:#F2F3F6}
 .wrap{max-width:1400px;margin:0 auto;display:flex;gap:24px;padding:16px;align-items:flex-start;justify-content:center}
@@ -78,6 +79,7 @@ html.dark .mnav a.on{color:#F2F2F2;font-weight:700}
 html.dark .stat{background:#1C1C1E;border-radius:12px;padding:12px}
 html.dark .stat span{display:block;font-size:12px;color:#A0A4AB}
 html.dark .mbtn2{flex:1;height:52px;border-radius:12px;background:#242426;display:inline-flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;border:none;font-family:inherit;color:#F2F2F2;cursor:pointer}
+html.dark .mbar{position:sticky;bottom:0;z-index:2;background:#121212;margin:20px -20px 0;padding:12px 20px 24px;border-top:1px solid #2E2E30}
 html.dark body{background:#242426}
 html.dark .side{width:220px;flex-shrink:0;background:#121212;border-radius:16px;padding:12px;position:sticky;top:76px}
 html.dark .sgrp{font-size:12px;font-weight:700;color:#A0A4AB;padding:10px 10px 6px}
@@ -208,7 +210,7 @@ html.dark body{color:#F2F2F2}
   </div>
 
   <nav class="mnav"><a href="#home" data-go="home"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>홈</a><a href="#capture" data-go="capture" class="on"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>위험평가</a><a href="#tbm" data-go="tbm"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>TBM</a><a href="#records" data-go="records"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>기록</a><a href="#me" data-go="me"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>내 정보</a></nav>
-</div></section><section data-k="analysis" data-t="light" hidden><div style="width: 390px; height: 1360px; box-sizing: border-box; background: #fff; color: #212124; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; overflow: hidden">
+</div></section><section data-k="analysis" data-t="light" hidden><div style="width: 390px; min-height: 844px; box-sizing: border-box; background: #fff; color: #212124; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column">
 
   <div style="display: flex; align-items: center; gap: 4px; padding: 6px 8px; height: 56px; box-sizing: border-box">
     <a href="#capture" data-go="capture" aria-label="이전 화면" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
@@ -284,9 +286,9 @@ html.dark body{color:#F2F2F2}
       </div>
     </div>
 
-    <a href="#tbm" data-go="tbm" style="margin-top: 20px; height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">TBM에서 같이 확인하기</a>
+    <div class="mbar"><a href="#tbm" data-go="tbm" style=" height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">TBM에서 같이 확인하기</a></div>
   </div>
-</div></section><section data-k="analysis" data-t="dark" hidden><div style="width: 390px; height: 1360px; box-sizing: border-box; background: #121212; color: #F2F2F2; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; overflow: hidden">
+</div></section><section data-k="analysis" data-t="dark" hidden><div style="width: 390px; min-height: 844px; box-sizing: border-box; background: #121212; color: #F2F2F2; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column">
 
   <div style="display: flex; align-items: center; gap: 4px; padding: 6px 8px; height: 56px; box-sizing: border-box">
     <a href="#capture" data-go="capture" aria-label="이전 화면" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
@@ -362,9 +364,9 @@ html.dark body{color:#F2F2F2}
       </div>
     </div>
 
-    <a href="#tbm" data-go="tbm" style="margin-top: 20px; height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">TBM에서 같이 확인하기</a>
+    <div class="mbar"><a href="#tbm" data-go="tbm" style=" height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">TBM에서 같이 확인하기</a></div>
   </div>
-</div></section><section data-k="tbm" data-t="light" hidden><div style="width: 390px; height: 940px; box-sizing: border-box; background: #fff; color: #212124; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; overflow: hidden">
+</div></section><section data-k="tbm" data-t="light" hidden><div style="width: 390px; min-height: 844px; box-sizing: border-box; background: #fff; color: #212124; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column">
 
   <div style="display: flex; align-items: center; gap: 4px; padding: 6px 8px; height: 56px; box-sizing: border-box">
     <a href="#analysis" data-go="analysis" aria-label="이전 화면" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
@@ -410,12 +412,12 @@ html.dark body{color:#F2F2F2}
       <div style="height: 84px; display: flex; align-items: center; justify-content: center"><svg width="180" height="56" viewBox="0 0 190 60" aria-hidden="true" fill="none" stroke="#212124" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42c10-24 18-30 22-22s-6 26 2 22 12-30 20-26-4 24 4 22 14-18 22-16 0 16 8 14 18-20 26-18 2 14 10 12 20-12 30-10 16 4 30 2"/></svg></div>
     </div>
 
-    <div style="display: flex; gap: 8px; margin-top: auto; padding: 16px 0 28px">
+    <div class="mbar" style="display: flex; gap: 8px; margin-top: auto">
       <a href="#capture" data-go="capture" style="width: 120px; height: 56px; border-radius: 12px; background: #F2F3F6; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">다시 찍기</a>
       <a href="#done" data-go="done" style="flex: 1; height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">서명하고 작업 시작</a>
     </div>
   </div>
-</div></section><section data-k="tbm" data-t="dark" hidden><div style="width: 390px; height: 940px; box-sizing: border-box; background: #121212; color: #F2F2F2; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; overflow: hidden">
+</div></section><section data-k="tbm" data-t="dark" hidden><div style="width: 390px; min-height: 844px; box-sizing: border-box; background: #121212; color: #F2F2F2; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column">
 
   <div style="display: flex; align-items: center; gap: 4px; padding: 6px 8px; height: 56px; box-sizing: border-box">
     <a href="#analysis" data-go="analysis" aria-label="이전 화면" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
@@ -461,7 +463,7 @@ html.dark body{color:#F2F2F2}
       <div style="height: 84px; display: flex; align-items: center; justify-content: center"><svg width="180" height="56" viewBox="0 0 190 60" aria-hidden="true" fill="none" stroke="#F2F2F2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42c10-24 18-30 22-22s-6 26 2 22 12-30 20-26-4 24 4 22 14-18 22-16 0 16 8 14 18-20 26-18 2 14 10 12 20-12 30-10 16 4 30 2"/></svg></div>
     </div>
 
-    <div style="display: flex; gap: 8px; margin-top: auto; padding: 16px 0 28px">
+    <div class="mbar" style="display: flex; gap: 8px; margin-top: auto">
       <a href="#capture" data-go="capture" style="width: 120px; height: 56px; border-radius: 12px; background: #242426; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">다시 찍기</a>
       <a href="#done" data-go="done" style="flex: 1; height: 56px; border-radius: 12px; background: #E60012; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">서명하고 작업 시작</a>
     </div>
